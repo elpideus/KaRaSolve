@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# Superpowers / AI agent internals
+.superpowers/
+AGENTS.md
+docs/superpowers/
+
+# Installer build artifacts
+installer/assets/python_embeddable.zip
+installer/assets/ffmpeg.zip
+installer/assets/ffmpeg/
+installer/assets/plugin/
+installer/assets/get-pip.py
+installer/build_tmp/
+installer/dist/
+installer/__pycache__/
+installer/steps/__pycache__/
+installer/tests/__pycache__/
+installer/build/
+*.spec
+
+# Runtime / download logs
+*.log
+karasolve_download.log
